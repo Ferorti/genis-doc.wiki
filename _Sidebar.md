@@ -1,7 +1,7 @@
 ### 🧬 Programa GENis
 - [[Home]]
 - [[Visión general]]
-- [[Funcionalidades  del sistema GENis]]
+- [[Funcionalidades del sistema GENis]]
 
 ### 🛠️ Documentación Técnica
 - [[Licencia del software]]
