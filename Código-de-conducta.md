@@ -1,7 +1,3 @@
-> ⚠️ **Placeholder.** No se dispone, entre el material de referencia (papers, manual de usuario, manual de instalación), de un documento formal de "código de conducta" para contribuyentes o comunidad (del estilo *Contributor Covenant*). Esta página reúne los **principios éticos** que la documentación científica del proyecto sí declara explícitamente, como base sobre la cual se podría redactar un código de conducta formal.
-
----
-
 ## ⚖️ Consideraciones éticas declaradas del proyecto
 
 Dado que el ADN contiene información personal única, los datos genéticos pueden afectar derechos fundamentales y presentar dilemas morales que requieren mecanismos de control democrático y supervisión especial. La publicación de referencia de GENis en *Communications of the ACM* (2024) señala explícitamente:
@@ -20,6 +16,8 @@ Según la Declaración de Principios incluida en el Manual de Usuario:
 
 GENis es explícitamente producto del **esfuerzo mancomunado** de actores de distintos países: comunidad científica, universidades, órganos judiciales, fuerzas de seguridad, empresas del sector privado y organizaciones de la sociedad civil. La comunidad promueve la **contribución abierta y verificable** al código, la documentación y los estándares, asegurando trazabilidad, control de calidad y mejora continua — ver [[Gobernanza]].
 
----
+## 📜 Reglas de participación
 
-> Si la institución define un código de conducta formal para contribuyentes (reglas de participación en issues/PRs, mecanismos de reporte de conductas indebidas, etc.), reemplazar este placeholder por ese documento.
+- Canal de reporte de conductas indebidas: **[completar]**
+- Reglas de participación en issues / pull requests: **[completar]**
+- Mecanismo de resolución de conflictos entre contribuyentes: **[completar]**

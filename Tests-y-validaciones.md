@@ -58,6 +58,7 @@ La licencia **AGPL-3.0** (ver [[Licencia del software]]) habilita explícitament
 - Chernomoretz, A. et al. (2020). *GENis, an open-source multi-tier forensic DNA information system.* Forensic Science International: Reports, 2, 100132. https://doi.org/10.1016/j.fsir.2020.100132
 - Marsico, F. et al. (2024). *The Missing Person problem through the lens of information theory.* Forensic Science International: Genetics, 70, 103025. https://doi.org/10.1016/j.fsigen.2024.103025
 
----
+## 📈 Cobertura y resultados actuales
 
-> **Nota:** esta página no incluye reportes de cobertura de tests actuales ni resultados numéricos actualizados de las simulaciones (no forman parte del material de referencia disponible). Si se dispone de reportes de CI/cobertura recientes, agregarlos aquí.
+- Cobertura de tests reportada por CI: **[completar]%**
+- Resultado más reciente de la simulación de validación estadística: **[completar]**

@@ -1,7 +1,3 @@
-> ⚠️ **Página parcialmente placeholder.** El material de referencia disponible (papers científicos, manual de usuario, manual de instalación) no incluye un documento comercial/institucional de modelos de soporte (niveles de soporte, canales de contacto, tiempos de respuesta comerciales, etc.). Lo que sigue es lo que sí puede inferirse razonablemente de la documentación técnica.
-
----
-
 ## 🛠️ Compromiso de mantenimiento declarado
 
 El **Anexo V** del Manual de Usuario ("Marco de Seguridad y Protección de Datos Personales") establece que el equipo de desarrollo de GENis se compromete a:
@@ -20,6 +16,10 @@ El **Anexo V** del Manual de Usuario ("Marco de Seguridad y Protección de Datos
 
 Según el mismo Anexo V, las decisiones jurídicas y organizacionales que enmarcan el soporte y la operación cotidiana (base legal, responsable del tratamiento, capacitación del personal, integridad operativa del servicio) son responsabilidad de **cada institución que despliega y opera GENis**, no del equipo central de desarrollo — coherente con el modelo de distribución de software libre bajo licencia AGPL-3.0 ("se provee tal cual, sin garantía de ningún tipo").
 
----
+## 📞 Canales y niveles de soporte
 
-> Si existen acuerdos de soporte formales (por ejemplo, con Fundación Sadosky o integradores locales), niveles de severidad de incidentes, o canales oficiales de contacto, agregarlos aquí.
+| Nivel | Alcance | Canal | Tiempo de respuesta |
+|---|---|---|---|
+| Soporte técnico | [completar] | [completar] | [completar] |
+| Soporte de seguridad / vulnerabilidades | Divulgación responsable | [completar] | [completar] |
+| Integradores / soporte comercial | [completar] | [completar] | [completar] |

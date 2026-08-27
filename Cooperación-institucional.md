@@ -35,6 +35,7 @@ A diferencia de **CODIS** (FBI, EE.UU.), que requiere un memorando de entendimie
 - Sibilla, G., Schapachnik, F., Escobar, M.S. (2024). *GENis: Open Source Forensic Genetics Software for Judicial Cooperation.* Communications of the ACM, 67(8), 68–69. https://doi.org/10.1145/3653291
 - Chernomoretz, A. et al. (2020). *GENis, an open-source multi-tier forensic DNA information system.* Forensic Science International: Reports, 2, 100132.
 
----
+## 📄 Convenios y acuerdos vigentes
 
-> No se cuenta con material de referencia sobre acuerdos de cooperación específicos, convenios firmados o mecanismos formales de gobernanza multilateral (más allá de lo descripto arriba); si existe documentación institucional adicional, se puede ampliar esta página.
+- Convenios bilaterales/multilaterales firmados: **[completar]**
+- Mecanismo formal de gobernanza multilateral entre instancias interconectadas: **[completar]**
