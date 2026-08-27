@@ -14,7 +14,7 @@ GENis está construido exclusivamente sobre **tecnologías open source**, siguie
 |-----------------------------|----------------------------------|-------------------------------------------------------------------------------|
 | **Lenguaje Backend**        | Scala                            | Lenguaje funcional sobre JVM8                                                 |
 | **Framework Web**           | Play! Framework 2.3.x            | Arquitectura reactiva para el servidor de aplicación                          |
-| **Base de Datos Relacional**| PostgreSQL 9.6 (con Slick)       | Configuración del sistema, metadatos de perfiles, logs operacionales          |
+| **Base de Datos Relacional**| PostgreSQL 14 (con Slick)        | Configuración del sistema, metadatos de perfiles, logs operacionales          |
 | **Base de Datos NoSQL**     | MongoDB 3.4 + Apache Spark       | Almacenamiento de perfiles genéticos, algoritmos de matching con MapReduce    |
 | **Directorio de Usuarios**  | OpenLDAP                         | Usuarios, roles, permisos, certificados (autenticación y autorización)        |
 | **Frontend Framework**      | AngularJS + Bootstrap            | Single-Page Application (SPA) con patrón Model-View-Controller                |
@@ -64,7 +64,7 @@ Play! Framework proporciona una arquitectura reactiva que permite:
 
 GENis utiliza una **estrategia de persistencia dual** por razones de seguridad y performance:
 
-#### **3.1. Base de Datos Relacional: PostgreSQL 9.6**
+#### **3.1. Base de Datos Relacional: PostgreSQL 14**
 
 **Tecnología de acceso:** Slick (Scala Language-Integrated Connection Kit)
 
@@ -198,24 +198,28 @@ GENis incluye una funcionalidad **opcional** para verificar la integridad de per
 
 ## Requerimientos de Hardware
 
-### Configuración Mínima
+### Procesador
 
-| Componente          | Especificación                               |
-|---------------------|----------------------------------------------|
-| **Procesador**      | Intel Xeon 2 GHz doble núcleo (o equivalente)|
-| **Memoria RAM**     | 3 GB (mínimo requerido) / 12 GB (recomendado)|
-| **Almacenamiento**  | 32 GB (SO + aplicaciones base) + 250 GB (datos)|
-| **Conectividad**    | Fast Ethernet 1000 MB/s                      |
-| **Puerto USB**      | Requerido para backups/transferencias        |
+| Nivel        | Especificación                                                          |
+|--------------|--------------------------------------------------------------------------|
+| **Mínimo**   | 64 bits, quad-core a 3 GHz (Intel Core i5/i7, Xeon E o AMD equivalente)   |
+| **Recomendado** | 8 núcleos o más                                                        |
 
-### Configuración Recomendada
+### Memoria RAM
 
-| Componente          | Especificación                                    |
-|---------------------|---------------------------------------------------|
-| **Procesador**      | Intel Core i5 o Xeon E3-1200 v3 @ 3.4 GHz (4 núcleos)|
-| **Memoria RAM**     | 12 GB                                             |
-| **Almacenamiento**  | 1-5 TB efectivo en RAID 5 (hardware/software)     |
-| **Conectividad**    | Gigabit Ethernet                                  |
+| Nivel                  | Especificación |
+|------------------------|-----------------|
+| **Mínimo requerido**   | 8 GB            |
+| **Mínimo recomendado** | 16 GB           |
+
+### Almacenamiento
+
+- **64 GB SSD** reservados para el sistema operativo y aplicaciones de base
+- **500 GB** para almacenamiento de datos (SSD recomendado para mejor rendimiento)
+
+### Conectividad
+
+- Placa de red **Gigabit Ethernet (1 Gbps)** o superior
 
 ### Criterio de Almacenamiento
 
