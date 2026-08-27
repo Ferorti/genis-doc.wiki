@@ -39,3 +39,21 @@ Revisión de los archivos en `tmp/wiki/` contra el estado actual del repositorio
 ## No verificable desde el repo (se dejó sin cambios)
 
 - Detalles institucionales/legales (acuerdo con BFA - Blockchain Federal Argentina, hardening de SO en Debian 9.4 Stretch, aplicaciones TOTP compatibles): no hay evidencia en el código que los confirme o contradiga; probablemente provienen de documentación externa (manual de instalación en PDF) no incluida en este repo.
+
+---
+
+## Páginas nuevas generadas (según `_Sidebar.md`)
+
+Se recibieron 7 PDFs de referencia (`tmp/wiki/*.pdf`): Manual de Usuario (`manual.pdf`, ES, v5.1.13, 299p; `GENis.-.User.Manual.pdf`, EN, 94p), Manual de Instalación (`instalacion.pdf`, ES, 62p; `GENis.-.Installation.Procedure.pdf`, EN, 59p), y tres papers científicos (`Paper.FSI.GENis.2020.pdf` — Chernomoretz et al., FSI:Reports 2020; `The.missing.person.problem...pdf` — Marsico et al., FSI:Genetics 2024; `3653291.pdf` — Sibilla et al., Communications of the ACM 2024). Se generaron las 10 páginas que faltaban en `_Sidebar.md` y no existían aún en `tmp/wiki/`:
+
+1. **`Manual-de-Usuario-Administrador.md`** — índice/resumen de las 28 secciones y 5 anexos del Manual de Usuario oficial, con links a los PDF publicados en el repo `fundacion-sadosky/genis` (ya referenciados por el propio `README.md`). Contenido real, no placeholder.
+2. **`Tests-y-validaciones.md`** — combina hechos verificables del repo (124 archivos de test en `test/`, `ScoverageKeys.minimumCoverage := 80` en `build.sbt`, `sbt scalastyle`) con el estudio de validación estadística de los 330 perfiles simulados del paper FSI 2020 y la validación del motor de parentesco MPI del paper de teoría de la información (paquete `forensIT`). Contenido real.
+3. **`Estándares-y-mejores-prácticas.md`** — estándares citados explícitamente en el Anexo V del manual (ISO/IEC 27001, OWASP ASVS, AGPL-3.0) y en la introducción del manual (ISFG, ENFSI, INTERPOL, NRC II, DPGA, DIA). Contenido real.
+4. **`Instalación-del-software.md`** — resume el procedimiento oficial de instalación (Debian, LDAP, Java 8, PostgreSQL, MongoDB, RAID, hardening) y agrega, aparte, cómo difiere el entorno de desarrollo actual del repo (`docker-compose.yml`: Postgres 14.9, Mongo 3.4.20, OpenLDAP 2.6) para no mezclar la guía oficial de 2020/2023 con el estado actual del repo. Contenido real.
+5. **`Gobernanza.md`** y **`Cooperación-institucional.md`** — construidas casi enteramente a partir del paper de *Communications of the ACM* (origen 2014, +100 expertos, adopción en Argentina/México/Rep. Dominicana, comparación con CODIS, ODS 16 de la ONU) y del paper FSI 2020 (contexto federal argentino). Contenido real.
+6. **`Código-de-conducta.md`** — **parcialmente placeholder**: no existe un código de conducta formal en el material de referencia; se documentaron en su lugar las consideraciones éticas explícitas del paper CACM (consulta al Comité Nacional de Bioética, ADN no codificante, límites de la evidencia genética) como base para uno futuro.
+7. **`Modelos-de-soporte.md`** — **parcialmente placeholder**: sin documento comercial de soporte; se usó el compromiso de mantenimiento y divulgación responsable del Anexo V del manual.
+8. **`Preguntas-frecuentes.md`** — FAQ real construida a partir de casos concretos del manual (2FA/OTP, blanqueo de contraseña, códigos de error E01xx–E08xx del Anexo IV, requisitos de instalación sin Internet).
+9. **`Modelo-de-SLA.md`** — **placeholder casi total**: no hay ningún SLA documentado en el material disponible; solo se referencia la cláusula de garantía "tal cual" de la AGPL-3.0.
+
+**Nombres de archivo:** el sidebar usa `[[Manual de Usuario / Administrador]]`, que contiene una barra `/` no apta para un nombre de archivo plano; se usó `Manual-de-Usuario-Administrador.md` (sin la barra) siguiendo la convención dash-separada del resto de los archivos existentes.
