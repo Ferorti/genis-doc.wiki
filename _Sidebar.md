@@ -1,8 +1,9 @@
 ### 🧬 Programa GENis
 - [[Home]]
 - [[Visión general]]
-- [[Funcionalidades del sistema GENis]]
 - [[Genética Forense|GeneticaForense]]
+- [[Funcionalidades][Funcionalidades del sistema GENis]]
+
 
 ### 🛠️ Documentación Técnica
 - [[Licencia del software]]
