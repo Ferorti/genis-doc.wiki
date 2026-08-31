@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Visión general]]
 - [[Funcionalidades del sistema GENis]]
+- [[Genética Forense|GeneticaForense]]
 
 ### 🛠️ Documentación Técnica
 - [[Licencia del software]]
