@@ -1,7 +1,7 @@
 ### 🧬 Programa GENis
 - [[Home]]
 - [[Visión general]]
-- [[Genética Forense|GeneticaForense]]
+- [[Genética Forense|Motor de Genética Forense]]
 - [[Funcionalidades|Funcionalidades del sistema GENis]]
 
 
