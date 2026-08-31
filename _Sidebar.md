@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Visión general]]
 - [[Genética Forense|GeneticaForense]]
-- [[Funcionalidades][Funcionalidades del sistema GENis]]
+- [Funcionalidades[Funcionalidades del sistema GENis]]
 
 
 ### 🛠️ Documentación Técnica
